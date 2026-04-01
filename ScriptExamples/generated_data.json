@@ -1,0 +1,240 @@
+{
+  "skeleton": {
+    "hash": "",
+    "spine": "4.2",
+    "x": -100,
+    "y": 0,
+    "width": 200,
+    "height": 400,
+    "images": "./images/",
+    "audio": "./audio/"
+  },
+  "bones": [
+    {
+      "name": "root"
+    },
+    {
+      "name": "hip",
+      "parent": "root",
+      "length": 40,
+      "x": 0,
+      "y": 120
+    },
+    {
+      "name": "torso",
+      "parent": "hip",
+      "length": 80,
+      "x": 0,
+      "y": 0
+    },
+    {
+      "name": "head",
+      "parent": "torso",
+      "length": 50,
+      "x": 0,
+      "y": 80
+    },
+    {
+      "name": "upper-arm-L",
+      "parent": "torso",
+      "length": 60,
+      "x": -20,
+      "y": 60,
+      "rotation": -90
+    },
+    {
+      "name": "lower-arm-L",
+      "parent": "upper-arm-L",
+      "length": 55,
+      "x": 60,
+      "y": 0
+    },
+    {
+      "name": "upper-arm-R",
+      "parent": "torso",
+      "length": 60,
+      "x": 20,
+      "y": 60,
+      "rotation": 90
+    },
+    {
+      "name": "lower-arm-R",
+      "parent": "upper-arm-R",
+      "length": 55,
+      "x": 60,
+      "y": 0
+    },
+    {
+      "name": "upper-leg-L",
+      "parent": "hip",
+      "length": 70,
+      "x": -15,
+      "y": 0,
+      "rotation": -90
+    },
+    {
+      "name": "lower-leg-L",
+      "parent": "upper-leg-L",
+      "length": 65,
+      "x": 70,
+      "y": 0
+    },
+    {
+      "name": "upper-leg-R",
+      "parent": "hip",
+      "length": 70,
+      "x": 15,
+      "y": 0,
+      "rotation": 90
+    },
+    {
+      "name": "lower-leg-R",
+      "parent": "upper-leg-R",
+      "length": 65,
+      "x": 70,
+      "y": 0
+    }
+  ],
+  "slots": [
+    {
+      "name": "slot-upper-leg-R",
+      "bone": "upper-leg-R",
+      "attachment": "upper-leg-R"
+    },
+    {
+      "name": "slot-lower-leg-R",
+      "bone": "lower-leg-R",
+      "attachment": "lower-leg-R"
+    },
+    {
+      "name": "slot-upper-leg-L",
+      "bone": "upper-leg-L",
+      "attachment": "upper-leg-L"
+    },
+    {
+      "name": "slot-lower-leg-L",
+      "bone": "lower-leg-L",
+      "attachment": "lower-leg-L"
+    },
+    {
+      "name": "slot-upper-arm-R",
+      "bone": "upper-arm-R",
+      "attachment": "upper-arm-R"
+    },
+    {
+      "name": "slot-lower-arm-R",
+      "bone": "lower-arm-R",
+      "attachment": "lower-arm-R"
+    },
+    {
+      "name": "slot-hip",
+      "bone": "hip",
+      "attachment": "hip"
+    },
+    {
+      "name": "slot-torso",
+      "bone": "torso",
+      "attachment": "torso"
+    },
+    {
+      "name": "slot-head",
+      "bone": "head",
+      "attachment": "head"
+    },
+    {
+      "name": "slot-upper-arm-L",
+      "bone": "upper-arm-L",
+      "attachment": "upper-arm-L"
+    },
+    {
+      "name": "slot-lower-arm-L",
+      "bone": "lower-arm-L",
+      "attachment": "lower-arm-L"
+    }
+  ],
+  "skins": [
+    {
+      "name": "default",
+      "attachments": {
+        "slot-hip": {
+          "hip": {
+            "type": "region",
+            "width": 50,
+            "height": 40
+          }
+        },
+        "slot-torso": {
+          "torso": {
+            "type": "region",
+            "width": 60,
+            "height": 80
+          }
+        },
+        "slot-head": {
+          "head": {
+            "type": "region",
+            "width": 55,
+            "height": 55
+          }
+        },
+        "slot-upper-arm-L": {
+          "upper-arm-L": {
+            "type": "region",
+            "width": 60,
+            "height": 20
+          }
+        },
+        "slot-lower-arm-L": {
+          "lower-arm-L": {
+            "type": "region",
+            "width": 55,
+            "height": 18
+          }
+        },
+        "slot-upper-arm-R": {
+          "upper-arm-R": {
+            "type": "region",
+            "width": 60,
+            "height": 20
+          }
+        },
+        "slot-lower-arm-R": {
+          "lower-arm-R": {
+            "type": "region",
+            "width": 55,
+            "height": 18
+          }
+        },
+        "slot-upper-leg-L": {
+          "upper-leg-L": {
+            "type": "region",
+            "width": 70,
+            "height": 25
+          }
+        },
+        "slot-lower-leg-L": {
+          "lower-leg-L": {
+            "type": "region",
+            "width": 65,
+            "height": 22
+          }
+        },
+        "slot-upper-leg-R": {
+          "upper-leg-R": {
+            "type": "region",
+            "width": 70,
+            "height": 25
+          }
+        },
+        "slot-lower-leg-R": {
+          "lower-leg-R": {
+            "type": "region",
+            "width": 65,
+            "height": 22
+          }
+        }
+      }
+    }
+  ],
+  "animations": {}
+}
